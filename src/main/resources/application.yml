@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: jwt-opaque
+  mongodb:
+    host: localhost:27017
+    database: demo
+
+jwt:
+  secret-key: your-256-bit-secret-key-must-be-32-chars
+  access-token-expiration: 900000
+  refresh-token-expiration: 604800000
+#logging:
+#  level:
+#    org.springframework: debug
